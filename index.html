@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Binary to Decimal Converter</title><style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:24px;line-height:1.5;color:#1f2328}input,button{font:inherit;padding:10px;margin:6px 6px 6px 0}button{cursor:pointer}#result{font-weight:700;margin-top:16px}</style></head>
+<body><h1>Binary to Decimal Converter</h1><p>Enter a binary number using only 0s and 1s to see its decimal value.</p>
+<label>Binary number <input id="bin" value="101101"></label><button id="go">Convert</button><p id="result" aria-live="polite"></p>
+<script>document.getElementById('go').onclick=()=>{const s=document.getElementById('bin').value.trim(),r=document.getElementById('result');if(!/^[01]+$/.test(s)){r.textContent='Please enter only 0s and 1s.';return}r.textContent=s+' in binary = '+parseInt(s,2)+' in decimal.';};</script></body></html>
